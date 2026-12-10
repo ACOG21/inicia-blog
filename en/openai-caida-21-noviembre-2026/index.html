@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance | inicIA</title>
+<meta name="description" content="On November 21, 2026, routine maintenance on a Postgres database knocked out OpenAI&#x27;s authentication for 211 minutes: 75% of requests to ChatGPT and the API failed. What happened, which services were affected and what OpenAI changed after.">
+<meta name="keywords" content="ChatGPT outage November 21 2026, OpenAI outage November 2026, ChatGPT 75% failure rate">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ia.adriana.homes/en/openai-caida-21-noviembre-2026/">
+    <link rel="alternate" hreflang="es" href="https://ia.adriana.homes/es/openai-caida-21-noviembre-2026/" />
+    <link rel="alternate" hreflang="en" href="https://ia.adriana.homes/en/openai-caida-21-noviembre-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://ia.adriana.homes/es/openai-caida-21-noviembre-2026/" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance | inicIA">
+<meta property="og:description" content="On November 21, 2026, routine maintenance on a Postgres database knocked out OpenAI&#x27;s authentication for 211 minutes: 75% of requests to ChatGPT and the API failed. What happened, which services were affected and what OpenAI changed after.">
+<meta property="og:url" content="https://ia.adriana.homes/en/openai-caida-21-noviembre-2026/">
+<meta property="og:site_name" content="inicIA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance | inicIA">
+<meta name="twitter:description" content="On November 21, 2026, routine maintenance on a Postgres database knocked out OpenAI&#x27;s authentication for 211 minutes: 75% of requests to ChatGPT and the API failed. What happened, which services were affected and what OpenAI changed after.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance", "description": "On November 21, 2026, routine maintenance on a Postgres database knocked out OpenAI's authentication for 211 minutes: 75% of requests to ChatGPT and the API failed. What happened, which services were affected and what OpenAI changed after.", "datePublished": "2026-11-23", "inLanguage": "en", "author": {"@type": "Organization", "name": "inicIA", "url": "https://ia.adriana.homes"}, "mainEntityOfPage": "https://ia.adriana.homes/en/openai-caida-21-noviembre-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "inicIA", "item": "https://ia.adriana.homes/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ia.adriana.homes/en/"}, {"@type": "ListItem", "position": 3, "name": "ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance", "item": "https://ia.adriana.homes/en/openai-caida-21-noviembre-2026/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long did the November 21, 2026 ChatGPT outage last?", "acceptedAnswer": {"@type": "Answer", "text": "211 minutes, from 1:48 to 5:21 p.m. Pacific time. The failure rate peaked at 75% across ChatGPT and the API, and all systems were back to normal by the morning of Sunday, November 22."}}, {"@type": "Question", "name": "What caused the OpenAI outage?", "acceptedAnswer": {"@type": "Answer", "text": "Scheduled maintenance on a Postgres database service behind the Primary API, which handles authentication across the whole platform. Both read replicas failed at the same time, and authentication went down with them."}}, {"@type": "Question", "name": "Which OpenAI services were affected?", "acceptedAnswer": {"@type": "Answer", "text": "On the API: Chat Completions, Fine-tuning, Embeddings, Images, Batch, Audio, Moderations, Realtime and Files. In ChatGPT: conversations, login, search, file uploads and Voice mode."}}, {"@type": "Question", "name": "How do I keep an AI provider outage from stopping my business?", "acceptedAnswer": {"@type": "Answer", "text": "With a second model ready to take over and a contingency plan built into the flow design. The week of November 18 brought three new models with lower per-task prices, so switching models in minutes is now a real option."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090E;--panel:#101218;--violet:#8064DB;--cyan:#23CBE5;--blue:#4F7BDD;--ivory:#F5F4F0;--text:#F5F4F0;--muted:#A9A7A1;--line:#20232e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(8,9,14,.92);backdrop-filter:blur(8px);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.wordmark .ia{color:var(--cyan)}
+.site-logo{display:block;width:auto}
+.lang-toggle{display:flex;gap:8px}
+.lang-toggle a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.lang-toggle a.active{color:#fff;border-color:var(--cyan)}
+main{padding:44px 0 60px}
+h1{font-size:clamp(30px,5vw,44px);margin:18px 0 10px}
+.byline{color:var(--muted);font-size:15px;margin-bottom:28px}
+h2{font-size:26px;margin:40px 0 14px;padding-top:8px}
+h2:first-of-type{margin-top:8px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--cyan)}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px 22px}
+li{margin-bottom:10px}
+blockquote{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0;color:#d8d7d2;font-style:italic}
+hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+a{color:var(--cyan)}
+.cta{background:linear-gradient(135deg,rgba(128,100,219,.16),rgba(35,203,229,.12));border:1px solid rgba(128,100,219,.4);border-radius:16px;padding:26px;margin:40px 0}
+.cta p{margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--violet),var(--cyan));color:#06060a;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:6px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--violet)}
+.card h2{font-size:22px;margin:0 0 8px;padding:0}
+.card p.desc{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.card .meta{font-size:13.5px;color:var(--muted)}
+.cat{display:inline-block;font-size:12.5px;color:var(--cyan);border:1px solid rgba(35,203,229,.4);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{padding:26px 0 10px}
+.hero h1{margin-top:0}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:640px}
+.gateway{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+details.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--panel)}
+details.faq summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 20px 18px;color:#d8d7d2}
+</style>
+</head><body>
+<header class="site"><div class="wrap">
+<a href="/en/"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:38px;width:auto;display:block"></a>
+<nav class="lang-toggle"><a class="active">EN</a><a href="/es/openai-caida-21-noviembre-2026/">ES</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumb"><a href="/en/">Blog</a> &nbsp;/&nbsp; noticias</nav>
+<h1>ChatGPT went down for 3.5 hours on November 21: 75% of requests failed over a database maintenance</h1>
+<p class="byline">By <strong>inicIA</strong> · November 23, 2026 · 6 min read</p>
+<h2>Direct answer</h2>
+<p>On <strong>Saturday, November 21, 2026</strong>, between <strong>1:48 and 5:21 p.m. Pacific time</strong>, a large portion of requests to OpenAI failed, peaking at a <strong>75% failure rate</strong> on paid and free ChatGPT and the API. The incident lasted <strong>211 minutes</strong>. The cause, per OpenAI's own report, was scheduled maintenance on a Postgres database service used by its Primary API, the system that handles authentication across the whole platform: both read replicas failed at the same time, and authentication went down with them. All systems were back to normal by the morning of Sunday, November 22.</p>
+<h2>What exactly broke</h2>
+<ul>
+<li><strong>The single point of failure was authentication:</strong> the Primary API handles user authentication and service-to-service authentication across OpenAI's entire stack. When its read replicas failed, the request paths that depended on them failed too, even though the primary database was unaffected.</li>
+<li><strong>Both replicas failed together:</strong> the maintenance took both read copies offline and out of sync at the same time. The redundancy that was supposed to protect the system failed in the same window.</li>
+<li><strong>On the API:</strong> the failure reached Chat Completions, Fine-tuning, Embeddings, Images, Batch, Audio, Moderations, Realtime and the Files endpoint.</li>
+<li><strong>In ChatGPT:</strong> the failure reached Conversations, Login, Search, file uploads and Voice mode. Users could not sign in, load conversations or get answers.</li>
+<li><strong>Recovery took two attempts:</strong> engineers tried to revive the replicas and spin up replacements in other regions without success. The fix was working with their provider to bring two new replicas into service in the same region.</li>
+</ul>
+<h2>What OpenAI changed after</h2>
+<ul>
+<li><strong>A moratorium on similar maintenance:</strong> OpenAI paused that kind of database maintenance until stronger safeguards are in place.</li>
+<li><strong>Connection tuning:</strong> it retuned connection-churn settings on its Postgres deployment.</li>
+<li><strong>A traffic switch:</strong> it shipped a feature flag that lets operators shift traffic away from replicas by percentage, giving teams a gradual dial for shifting traffic.</li>
+<li><strong>Pre-maintenance review:</strong> OpenAI announced a review process before every future maintenance job, with a rapid recovery plan in place before work begins.</li>
+</ul>
+<h2>The lesson for your business</h2>
+<ul>
+<li><strong>One provider is one point of failure:</strong> if your agent, your customer support or your sales flow depends on a single AI API, a 3.5-hour outage is an outage of your whole operation. The contingency plan is part of the design, not an extra.</li>
+<li><strong>Redundancy has to fail separately:</strong> two replicas failing in the same window stop protecting the system. Ask your provider how failures are isolated between copies and how many copies exist.</li>
+<li><strong>Keep a second model ready:</strong> the week of November 18 brought three new models to market, with lower per-task prices. A flow that can switch models in minutes survives an outage; one tied to a single model does not.</li>
+</ul>
+<p>Note: this article summarizes the post-incident report OpenAI published on its status page on November 21, 2026 and coverage by Emergent, The Apex Wire, LexxWire and the AI Briefing daily summary. Figures and timeline come from OpenAI. Informational content.</p>
+
+<div class="cta"><h2>Want AI that works for your business?</h2><p>Message us on WhatsApp and let's talk about automation and AI agents for your business.</p><a class="btn" href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">WhatsApp inicIA</a></div>
+<h2>Related articles</h2>
+<ul>
+<li><a href="https://ia.adriana.homes/en/cuando-agente-ia-se-equivoca/">Qué hacer cuando tu agente de IA se equivoca</a></li>
+<li><a href="https://ia.adriana.homes/en/preparar-negocio-antes-automatizar/">Antes de automatizar: cómo ordenar tu negocio para que la IA funcione</a></li>
+<li><a href="https://ia.adriana.homes/en/cuanto-cuesta-implementar-ia-negocio-2026/">Cuánto cuesta implementar IA en un negocio en 2026 (y los 3 errores que más dinero queman)</a></li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>How long did the November 21, 2026 ChatGPT outage last?</summary><div class="a">
+<p>211 minutes, from 1:48 to 5:21 p.m. Pacific time. The failure rate peaked at 75% across ChatGPT and the API, and all systems were back to normal by the morning of Sunday, November 22.</p>
+</div></details>
+<details class="faq"><summary>What caused the OpenAI outage?</summary><div class="a">
+<p>Scheduled maintenance on a Postgres database service behind the Primary API, which handles authentication across the whole platform. Both read replicas failed at the same time, and authentication went down with them.</p>
+</div></details>
+<details class="faq"><summary>Which OpenAI services were affected?</summary><div class="a">
+<p>On the API: Chat Completions, Fine-tuning, Embeddings, Images, Batch, Audio, Moderations, Realtime and Files. In ChatGPT: conversations, login, search, file uploads and Voice mode.</p>
+</div></details>
+<details class="faq"><summary>How do I keep an AI provider outage from stopping my business?</summary><div class="a">
+<p>With a second model ready to take over and a contingency plan built into the flow design. The week of November 18 brought three new models with lower per-task prices, so switching models in minutes is now a real option.</p>
+</div></details>
+</div></main>
+<footer class="site"><div class="wrap">
+<span style="display:flex;align-items:center;gap:10px"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:30px;width:auto;display:block"> <span>·&nbsp; © 2026 Todos los derechos reservados.</span></span>
+<span><a href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">Contacto por WhatsApp</a></span>
+</div></footer>
+</body></html>
