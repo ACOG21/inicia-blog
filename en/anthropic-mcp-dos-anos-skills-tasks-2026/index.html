@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available | inicIA</title>
+<meta name="description" content="Anthropic marked the second anniversary of the Model Context Protocol on November 24, 2026 with Skills over MCP in public beta and Tasks and Elicitation generally available in Claude and Claude Code. The standard protocol for connecting agents to tools is now infrastructure.">
+<meta name="keywords" content="MCP two years Anthropic 2026, Skills over MCP beta, MCP Tasks Elicitation generally available">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ia.adriana.homes/en/anthropic-mcp-dos-anos-skills-tasks-2026/">
+    <link rel="alternate" hreflang="es" href="https://ia.adriana.homes/es/anthropic-mcp-dos-anos-skills-tasks-2026/" />
+    <link rel="alternate" hreflang="en" href="https://ia.adriana.homes/en/anthropic-mcp-dos-anos-skills-tasks-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://ia.adriana.homes/es/anthropic-mcp-dos-anos-skills-tasks-2026/" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available | inicIA">
+<meta property="og:description" content="Anthropic marked the second anniversary of the Model Context Protocol on November 24, 2026 with Skills over MCP in public beta and Tasks and Elicitation generally available in Claude and Claude Code. The standard protocol for connecting agents to tools is now infrastructure.">
+<meta property="og:url" content="https://ia.adriana.homes/en/anthropic-mcp-dos-anos-skills-tasks-2026/">
+<meta property="og:site_name" content="inicIA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available | inicIA">
+<meta name="twitter:description" content="Anthropic marked the second anniversary of the Model Context Protocol on November 24, 2026 with Skills over MCP in public beta and Tasks and Elicitation generally available in Claude and Claude Code. The standard protocol for connecting agents to tools is now infrastructure.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available", "description": "Anthropic marked the second anniversary of the Model Context Protocol on November 24, 2026 with Skills over MCP in public beta and Tasks and Elicitation generally available in Claude and Claude Code. The standard protocol for connecting agents to tools is now infrastructure.", "datePublished": "2026-11-25", "inLanguage": "en", "author": {"@type": "Organization", "name": "inicIA", "url": "https://ia.adriana.homes"}, "mainEntityOfPage": "https://ia.adriana.homes/en/anthropic-mcp-dos-anos-skills-tasks-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "inicIA", "item": "https://ia.adriana.homes/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ia.adriana.homes/en/"}, {"@type": "ListItem", "position": 3, "name": "MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available", "item": "https://ia.adriana.homes/en/anthropic-mcp-dos-anos-skills-tasks-2026/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did the Model Context Protocol launch?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic launched it in November 2024 as an open protocol to connect AI models to data and tools. On November 24, 2026 it marked its second anniversary."}}, {"@type": "Question", "name": "What are Skills over MCP?", "acceptedAnswer": {"@type": "Answer", "text": "They are reusable capabilities that package a team's working knowledge and procedures, now available over MCP in Claude and Claude Code, in public beta."}}, {"@type": "Question", "name": "What do MCP Tasks and Elicitation do?", "acceptedAnswer": {"@type": "Answer", "text": "Tasks enables long-running work that runs asynchronously, with progress tracking. Elicitation lets the server ask the user for information in the middle of a task. Both are now generally available."}}, {"@type": "Question", "name": "Why does it matter that MCP is a standard?", "acceptedAnswer": {"@type": "Answer", "text": "Because an integration written once serves any MCP-compatible client, and tools from different providers share the same connection protocol."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090E;--panel:#101218;--violet:#8064DB;--cyan:#23CBE5;--blue:#4F7BDD;--ivory:#F5F4F0;--text:#F5F4F0;--muted:#A9A7A1;--line:#20232e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(8,9,14,.92);backdrop-filter:blur(8px);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.wordmark .ia{color:var(--cyan)}
+.site-logo{display:block;width:auto}
+.lang-toggle{display:flex;gap:8px}
+.lang-toggle a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.lang-toggle a.active{color:#fff;border-color:var(--cyan)}
+main{padding:44px 0 60px}
+h1{font-size:clamp(30px,5vw,44px);margin:18px 0 10px}
+.byline{color:var(--muted);font-size:15px;margin-bottom:28px}
+h2{font-size:26px;margin:40px 0 14px;padding-top:8px}
+h2:first-of-type{margin-top:8px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--cyan)}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px 22px}
+li{margin-bottom:10px}
+blockquote{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0;color:#d8d7d2;font-style:italic}
+hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+a{color:var(--cyan)}
+.cta{background:linear-gradient(135deg,rgba(128,100,219,.16),rgba(35,203,229,.12));border:1px solid rgba(128,100,219,.4);border-radius:16px;padding:26px;margin:40px 0}
+.cta p{margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--violet),var(--cyan));color:#06060a;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:6px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--violet)}
+.card h2{font-size:22px;margin:0 0 8px;padding:0}
+.card p.desc{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.card .meta{font-size:13.5px;color:var(--muted)}
+.cat{display:inline-block;font-size:12.5px;color:var(--cyan);border:1px solid rgba(35,203,229,.4);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{padding:26px 0 10px}
+.hero h1{margin-top:0}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:640px}
+.gateway{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+details.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--panel)}
+details.faq summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 20px 18px;color:#d8d7d2}
+</style>
+</head><body>
+<header class="site"><div class="wrap">
+<a href="/en/"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:38px;width:auto;display:block"></a>
+<nav class="lang-toggle"><a class="active">EN</a><a href="/es/anthropic-mcp-dos-anos-skills-tasks-2026/">ES</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumb"><a href="/en/">Blog</a> &nbsp;/&nbsp; noticias</nav>
+<h1>MCP turned two: Anthropic launched Skills over MCP, and Tasks and Elicitation are now generally available</h1>
+<p class="byline">By <strong>inicIA</strong> · November 25, 2026 · 6 min read</p>
+<h2>Direct answer</h2>
+<p><strong>Anthropic</strong> marked the <strong>second anniversary of the Model Context Protocol (MCP)</strong> on <strong>November 24, 2026</strong> with three moves: <strong>Skills over MCP</strong> in public beta in Claude and Claude Code, and <strong>MCP Tasks</strong> and <strong>Elicitation</strong> promoted to general availability. MCP is the open protocol Anthropic launched in November 2024 to connect AI models to data and tools. Two years later, the protocol is the standard layer on which Google, Microsoft and the rest of the industry connect their agents.</p>
+<h2>What launched on the anniversary</h2>
+<ul>
+<li><strong>Skills over MCP, in public beta:</strong> Skills, the reusable capabilities that package working knowledge and procedures, now travel over MCP in Claude and Claude Code. A team publishes its way of working once and its agents use it in any compatible client.</li>
+<li><strong>MCP Tasks, now generally available:</strong> the mechanism for long-running work that runs asynchronously. The agent starts a task, the server runs it in the background and the client receives the result when it is ready, with progress tracking along the way.</li>
+<li><strong>Elicitation, now generally available:</strong> the server's ability to ask the user for information in the middle of a task. The agent pauses, asks for what is missing and continues with the answer.</li>
+</ul>
+<h2>What it means that MCP turns two as a standard</h2>
+<ul>
+<li><strong>The integration is written once:</strong> before MCP, every connection between a model and a tool was a custom project. With the protocol, one MCP server serves Claude, Gemini, Copilot and any compatible client. The cost of connecting falls and the tool catalog grows.</li>
+<li><strong>Skills turn craft into an asset:</strong> a Skill packages how a team does its work: the steps, the criteria and the templates. Over MCP, that package is shared across tools and teams, and versioned like code.</li>
+<li><strong>Long tasks and mid-flow questions close the loop:</strong> Tasks and Elicitation solve the two gaps that held agents back in production: work that takes minutes or hours, and decisions that need a human data point. With both generally available, the agent already operates in real processes, with human supervision at the defined points.</li>
+<li><strong>The context of the week:</strong> the same day Google made its Workspace MCP servers generally available. The protocol Anthropic opened two years ago is today the route by which the big providers connect their agents to business applications.</li>
+</ul>
+<p>Note: this article summarizes Anthropic's announcement of November 24, 2026 and specialist press coverage of November 24 and 25. The Model Context Protocol is an open protocol launched by Anthropic in November 2024. Informational content.</p>
+
+<div class="cta"><h2>Want AI that works for your business?</h2><p>Message us on WhatsApp and let's talk about automation and AI agents for your business.</p><a class="btn" href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">WhatsApp inicIA</a></div>
+<h2>Related articles</h2>
+<ul>
+<li><a href="https://ia.adriana.homes/en/exp-realty-mcp-first-ai-choice-2026/">eXp Realty launched &quot;MCP First, AI of Choice&quot;: your favorite AI, connected to your business data</a></li>
+<li><a href="https://ia.adriana.homes/en/anthropic-claude-apps-dentro-chat-2026/">The apps moved inside Claude: Adobe, Canva and Notion open beside the chat</a></li>
+<li><a href="https://ia.adriana.homes/en/claude-manufacturing-autoalojado-2026/">Claude enters the factory and your own server: Manufacturing and self-hosted agents</a></li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>When did the Model Context Protocol launch?</summary><div class="a">
+<p>Anthropic launched it in November 2024 as an open protocol to connect AI models to data and tools. On November 24, 2026 it marked its second anniversary.</p>
+</div></details>
+<details class="faq"><summary>What are Skills over MCP?</summary><div class="a">
+<p>They are reusable capabilities that package a team's working knowledge and procedures, now available over MCP in Claude and Claude Code, in public beta.</p>
+</div></details>
+<details class="faq"><summary>What do MCP Tasks and Elicitation do?</summary><div class="a">
+<p>Tasks enables long-running work that runs asynchronously, with progress tracking. Elicitation lets the server ask the user for information in the middle of a task. Both are now generally available.</p>
+</div></details>
+<details class="faq"><summary>Why does it matter that MCP is a standard?</summary><div class="a">
+<p>Because an integration written once serves any MCP-compatible client, and tools from different providers share the same connection protocol.</p>
+</div></details>
+</div></main>
+<footer class="site"><div class="wrap">
+<span style="display:flex;align-items:center;gap:10px"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:30px;width:auto;display:block"> <span>·&nbsp; © 2026 Todos los derechos reservados.</span></span>
+<span><a href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">Contacto por WhatsApp</a></span>
+</div></footer>
+</body></html>
