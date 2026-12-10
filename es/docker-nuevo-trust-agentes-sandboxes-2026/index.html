@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo | inicIA</title>
+<meta name="description" content="Docker lanzó el 19 de noviembre de 2026 su nueva identidad, &#x27;Built to Run on Trust&#x27;, con Docker Sandboxes y Docker AI Governance como respuesta a un problema nuevo: los agentes de IA deciden qué ejecutar, a qué acceder y qué cambiar. Qué es cada pieza y qué cambia para los equipos que ya usan agentes de código.">
+<meta name="keywords" content="Docker agentes IA Sandboxes 2026, Docker AI Governance, Docker Built to Run on Trust">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/">
+    <link rel="alternate" hreflang="es" href="https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/" />
+    <link rel="alternate" hreflang="en" href="https://ia.adriana.homes/en/docker-nuevo-trust-agentes-sandboxes-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo | inicIA">
+<meta property="og:description" content="Docker lanzó el 19 de noviembre de 2026 su nueva identidad, &#x27;Built to Run on Trust&#x27;, con Docker Sandboxes y Docker AI Governance como respuesta a un problema nuevo: los agentes de IA deciden qué ejecutar, a qué acceder y qué cambiar. Qué es cada pieza y qué cambia para los equipos que ya usan agentes de código.">
+<meta property="og:url" content="https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/">
+<meta property="og:site_name" content="inicIA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo | inicIA">
+<meta name="twitter:description" content="Docker lanzó el 19 de noviembre de 2026 su nueva identidad, &#x27;Built to Run on Trust&#x27;, con Docker Sandboxes y Docker AI Governance como respuesta a un problema nuevo: los agentes de IA deciden qué ejecutar, a qué acceder y qué cambiar. Qué es cada pieza y qué cambia para los equipos que ya usan agentes de código.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo", "description": "Docker lanzó el 19 de noviembre de 2026 su nueva identidad, 'Built to Run on Trust', con Docker Sandboxes y Docker AI Governance como respuesta a un problema nuevo: los agentes de IA deciden qué ejecutar, a qué acceder y qué cambiar. Qué es cada pieza y qué cambia para los equipos que ya usan agentes de código.", "datePublished": "2026-11-22", "inLanguage": "es", "author": {"@type": "Organization", "name": "inicIA", "url": "https://ia.adriana.homes"}, "mainEntityOfPage": "https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "inicIA", "item": "https://ia.adriana.homes/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ia.adriana.homes/es/"}, {"@type": "ListItem", "position": 3, "name": "Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo", "item": "https://ia.adriana.homes/es/docker-nuevo-trust-agentes-sandboxes-2026/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué lanzó Docker el 19 de noviembre de 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Su nueva identidad, 'Built to Run on Trust', con Docker Sandboxes y Docker AI Governance: un runtime aislado para agentes de IA y una capa de políticas y auditoría para toda la organización."}}, {"@type": "Question", "name": "¿Qué es un Docker Sandbox?", "acceptedAnswer": {"@type": "Answer", "text": "Un entorno microVM aislado para correr agentes de código como Claude Code, Codex o Cursor, con su propio kernel, un motor Docker privado y un límite de hardware, en tu máquina o en la nube de Docker."}}, {"@type": "Question", "name": "¿En qué se diferencia de un contenedor normal?", "acceptedAnswer": {"@type": "Answer", "text": "El contenedor comparte el kernel del host y aísla cargas de trabajo. El sandbox da a cada agente su propia microVM con kernel propio, porque el agente es un actor que decide qué ejecutar y qué cambiar."}}, {"@type": "Question", "name": "¿Qué controla Docker AI Governance?", "acceptedAnswer": {"@type": "Answer", "text": "Políticas de sandbox para red y montajes, gobernanza de herramientas MCP con políticas Cedar, y un registro de auditoría de cada decisión de política que se envía a plataformas SIEM."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090E;--panel:#101218;--violet:#8064DB;--cyan:#23CBE5;--blue:#4F7BDD;--ivory:#F5F4F0;--text:#F5F4F0;--muted:#A9A7A1;--line:#20232e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(8,9,14,.92);backdrop-filter:blur(8px);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.wordmark .ia{color:var(--cyan)}
+.site-logo{display:block;width:auto}
+.lang-toggle{display:flex;gap:8px}
+.lang-toggle a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.lang-toggle a.active{color:#fff;border-color:var(--cyan)}
+main{padding:44px 0 60px}
+h1{font-size:clamp(30px,5vw,44px);margin:18px 0 10px}
+.byline{color:var(--muted);font-size:15px;margin-bottom:28px}
+h2{font-size:26px;margin:40px 0 14px;padding-top:8px}
+h2:first-of-type{margin-top:8px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--cyan)}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px 22px}
+li{margin-bottom:10px}
+blockquote{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0;color:#d8d7d2;font-style:italic}
+hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+a{color:var(--cyan)}
+.cta{background:linear-gradient(135deg,rgba(128,100,219,.16),rgba(35,203,229,.12));border:1px solid rgba(128,100,219,.4);border-radius:16px;padding:26px;margin:40px 0}
+.cta p{margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--violet),var(--cyan));color:#06060a;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:6px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--violet)}
+.card h2{font-size:22px;margin:0 0 8px;padding:0}
+.card p.desc{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.card .meta{font-size:13.5px;color:var(--muted)}
+.cat{display:inline-block;font-size:12.5px;color:var(--cyan);border:1px solid rgba(35,203,229,.4);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{padding:26px 0 10px}
+.hero h1{margin-top:0}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:640px}
+.gateway{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+details.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--panel)}
+details.faq summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 20px 18px;color:#d8d7d2}
+</style>
+</head><body>
+<header class="site"><div class="wrap">
+<a href="/es/"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:38px;width:auto;display:block"></a>
+<nav class="lang-toggle"><a class="active">ES</a><a href="/en/docker-nuevo-trust-agentes-sandboxes-2026/">EN</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumb"><a href="/es/">Blog</a> &nbsp;/&nbsp; noticias</nav>
+<h1>Docker se reinventa para la era de los agentes: los agentes son actores, no cargas de trabajo</h1>
+<p class="byline">Por <strong>inicIA</strong> · 22 de noviembre de 2026 · 6 min de lectura</p>
+<h2>Respuesta directa</h2>
+<p><strong>Docker</strong> lanzó el <strong>19 de noviembre de 2026</strong> su nueva identidad, <strong>"Built to Run on Trust"</strong> ("Construido para funcionar sobre confianza"), con una tesis en una frase: los contenedores aíslan cargas de trabajo, y los agentes son actores que deciden qué ejecutar, a qué acceder y qué cambiar. La respuesta de Docker tiene dos piezas nuevas: <strong>Docker Sandboxes</strong>, un runtime aislado para agentes, y <strong>Docker AI Governance</strong>, la capa de políticas y auditoría para toda la organización. La marca se organiza en tres pilares de confianza: una cadena de suministro confiable, un runtime confiable y un ecosistema confiable, con promesa explícita de evitar el bloqueo de proveedor.</p>
+<h2>Docker Sandboxes: una microVM por agente</h2>
+<ul>
+<li><strong>Un kernel propio por agente:</strong> cada sandbox corre el agente dentro de una microVM ligera con su propio kernel y un motor Docker privado, un límite de hardware, no un contenedor de kernel compartido.</li>
+<li><strong>El agente manda dentro, el host queda fuera:</strong> el agente tiene control total dentro de la máquina virtual, incluido sudo, y el host queda fuera de alcance salvo por las rutas compartidas de forma explícita.</li>
+<li><strong>La versión v0.54.0 llegó el 16 de noviembre:</strong> con el CLI sbx y el demonio sandboxd, políticas de red y montaje, y un kit Firecrawl que da a los agentes acceso web controlado en vivo, sin red abierta.</li>
+<li><strong>El CLI y el cómputo local son gratuitos:</strong> incluso para trabajo comercial. Los sandboxes en la nube requieren una suscripción a la plataforma de agentes de Docker y se miden por segundo.</li>
+</ul>
+<h2>Docker AI Governance: las reglas de toda la organización</h2>
+<ul>
+<li><strong>Políticas de sandbox:</strong> permiten o bloquean dominios, rangos de IP y puertos, y controlan qué rutas del host se pueden montar. La aplicación ocurre en el proxy y en la capa de montaje, no en el agente.</li>
+<li><strong>Gobernanza de herramientas MCP:</strong> los administradores deciden qué servidores MCP se pueden registrar y qué llamadas de herramientas puede hacer un agente, con políticas escritas en Cedar y evaluadas en el MCP Gateway de Docker antes de que se ejecute cada llamada. Los servidores sin verificar se deniegan por defecto.</li>
+<li><strong>Las credenciales nunca llegan al agente:</strong> se inyectan al momento de la llamada, así que los agentes usan las herramientas sin guardar las claves.</li>
+<li><strong>Un registro para auditar todo:</strong> cada decisión de política emite un evento estructurado con identidad del usuario, marca de tiempo y regla que lo activó, que se envía a plataformas SIEM como Splunk y Datadog. La gobernanza es un plan aparte, vendido por el equipo de ventas.</li>
+</ul>
+<h2>El contexto de noviembre</h2>
+<ul>
+<li><strong>La alianza Blueprint:</strong> el 2 de noviembre, Docker se sumó como miembro fundador de la Blueprint Alliance, una arquitectura de referencia de 12 empresas para asegurar agentes de IA.</li>
+<li><strong>El resto del lanzamiento:</strong> Desktop 4.100.0 con la marca nueva, y parches de emergencia para la vulnerabilidad Java4Shell (CVE-2026-114938) en el catálogo de Docker Hardened Images.</li>
+<li><strong>La ballena Moby se rediseñó:</strong> la agencia de marca Motto rediseñó la identidad visual, con la mascota Moby evolucionada como símbolo de una empresa definida por más que los contenedores.</li>
+<li><strong>La advertencia honesta de Docker:</strong> las políticas MCP rigen solo el tráfico que pasa por el MCP Gateway de Docker; una conexión directa del sandbox a un servidor cae en la política de red. Y a principios de noviembre se corrigieron dos escapes de sandbox de severidad alta en rutas de trabajo compartidas.</li>
+</ul>
+<p>Nota: este artículo resume el anuncio de Docker en su blog el 19 de noviembre de 2026, 'Meet the New Docker: Built to Run on Trust', presentado por la directora de marketing Terri Avnaim, y la documentación y guías de Docker Sandboxes y Docker AI Governance resumidas por APIDog, Mango Developer y TechBytes. Contenido informativo.</p>
+
+<div class="cta"><h2>¿Quieres IA que trabaje para tu negocio?</h2><p>Escríbenos por WhatsApp y hablemos de automatización y agentes de IA para tu negocio.</p><a class="btn" href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">WhatsApp inicIA</a></div>
+<h2>Enlaces relacionados</h2>
+<ul>
+<li><a href="https://ia.adriana.homes/es/cuando-agente-ia-se-equivoca/">Qué hacer cuando tu agente de IA se equivoca</a></li>
+<li><a href="https://ia.adriana.homes/es/privacidad-datos-ia-negocios/">Privacidad y datos: qué pasa con la información de tus clientes</a></li>
+<li><a href="https://ia.adriana.homes/es/conectar-crm-agentes-ia/">Cómo conectar tu CRM con agentes de IA (guía práctica)</a></li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Qué lanzó Docker el 19 de noviembre de 2026?</summary><div class="a">
+<p>Su nueva identidad, 'Built to Run on Trust', con Docker Sandboxes y Docker AI Governance: un runtime aislado para agentes de IA y una capa de políticas y auditoría para toda la organización.</p>
+</div></details>
+<details class="faq"><summary>¿Qué es un Docker Sandbox?</summary><div class="a">
+<p>Un entorno microVM aislado para correr agentes de código como Claude Code, Codex o Cursor, con su propio kernel, un motor Docker privado y un límite de hardware, en tu máquina o en la nube de Docker.</p>
+</div></details>
+<details class="faq"><summary>¿En qué se diferencia de un contenedor normal?</summary><div class="a">
+<p>El contenedor comparte el kernel del host y aísla cargas de trabajo. El sandbox da a cada agente su propia microVM con kernel propio, porque el agente es un actor que decide qué ejecutar y qué cambiar.</p>
+</div></details>
+<details class="faq"><summary>¿Qué controla Docker AI Governance?</summary><div class="a">
+<p>Políticas de sandbox para red y montajes, gobernanza de herramientas MCP con políticas Cedar, y un registro de auditoría de cada decisión de política que se envía a plataformas SIEM.</p>
+</div></details>
+</div></main>
+<footer class="site"><div class="wrap">
+<span style="display:flex;align-items:center;gap:10px"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:30px;width:auto;display:block"> <span>·&nbsp; © 2026 Todos los derechos reservados.</span></span>
+<span><a href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">Contacto por WhatsApp</a></span>
+</div></footer>
+</body></html>
