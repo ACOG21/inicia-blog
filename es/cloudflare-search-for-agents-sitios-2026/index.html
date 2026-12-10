@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa | inicIA</title>
+<meta name="description" content="Cloudflare lanzó el 25 de noviembre de 2026 Search for Agents: con un interruptor, cualquier sitio en Cloudflare gana un endpoint de búsqueda en /.well-known/search que los agentes de IA pueden consultar y que devuelve pasajes en Markdown. Está en beta en todos los planes y la facturación empieza el 1 de diciembre.">
+<meta name="keywords" content="Cloudflare Search for Agents 2026, buscador para agentes IA sitio web, well-known search agentes">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/">
+    <link rel="alternate" hreflang="es" href="https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/" />
+    <link rel="alternate" hreflang="en" href="https://ia.adriana.homes/en/cloudflare-search-for-agents-sitios-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa | inicIA">
+<meta property="og:description" content="Cloudflare lanzó el 25 de noviembre de 2026 Search for Agents: con un interruptor, cualquier sitio en Cloudflare gana un endpoint de búsqueda en /.well-known/search que los agentes de IA pueden consultar y que devuelve pasajes en Markdown. Está en beta en todos los planes y la facturación empieza el 1 de diciembre.">
+<meta property="og:url" content="https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/">
+<meta property="og:site_name" content="inicIA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa | inicIA">
+<meta name="twitter:description" content="Cloudflare lanzó el 25 de noviembre de 2026 Search for Agents: con un interruptor, cualquier sitio en Cloudflare gana un endpoint de búsqueda en /.well-known/search que los agentes de IA pueden consultar y que devuelve pasajes en Markdown. Está en beta en todos los planes y la facturación empieza el 1 de diciembre.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa", "description": "Cloudflare lanzó el 25 de noviembre de 2026 Search for Agents: con un interruptor, cualquier sitio en Cloudflare gana un endpoint de búsqueda en /.well-known/search que los agentes de IA pueden consultar y que devuelve pasajes en Markdown. Está en beta en todos los planes y la facturación empieza el 1 de diciembre.", "datePublished": "2026-12-01", "inLanguage": "es", "author": {"@type": "Organization", "name": "inicIA", "url": "https://ia.adriana.homes"}, "mainEntityOfPage": "https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "inicIA", "item": "https://ia.adriana.homes/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ia.adriana.homes/es/"}, {"@type": "ListItem", "position": 3, "name": "Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa", "item": "https://ia.adriana.homes/es/cloudflare-search-for-agents-sitios-2026/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es Search for Agents de Cloudflare?", "acceptedAnswer": {"@type": "Answer", "text": "Una función lanzada el 25 de noviembre de 2026 que indexa un sitio web y le da un endpoint de búsqueda en /.well-known/search, que los agentes de IA pueden consultar para recibir pasajes del contenido en Markdown."}}, {"@type": "Question", "name": "¿Cómo se activa Search for Agents?", "acceptedAnswer": {"@type": "Answer", "text": "Con un interruptor en Acciones rápidas de la página de resumen del dominio en el panel de Cloudflare. Cloudflare crea la instancia de AI Search, indexa el contenido y expone el endpoint."}}, {"@type": "Question", "name": "¿El endpoint escribe respuestas por el agente?", "acceptedAnswer": {"@type": "Answer", "text": "Devuelve contenido recuperado en Markdown; el modelo del agente escribe la respuesta con esos pasajes. El endpoint acepta peticiones GET y el método HTTP QUERY."}}, {"@type": "Question", "name": "¿Cuánto cuesta Search for Agents?", "acceptedAnswer": {"@type": "Answer", "text": "Está disponible en todos los planes, incluido el gratuito, con límites. El uso se factura según los precios de AI Search, con la facturación desde el 1 de diciembre de 2026."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090E;--panel:#101218;--violet:#8064DB;--cyan:#23CBE5;--blue:#4F7BDD;--ivory:#F5F4F0;--text:#F5F4F0;--muted:#A9A7A1;--line:#20232e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(8,9,14,.92);backdrop-filter:blur(8px);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.wordmark .ia{color:var(--cyan)}
+.site-logo{display:block;width:auto}
+.lang-toggle{display:flex;gap:8px}
+.lang-toggle a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.lang-toggle a.active{color:#fff;border-color:var(--cyan)}
+main{padding:44px 0 60px}
+h1{font-size:clamp(30px,5vw,44px);margin:18px 0 10px}
+.byline{color:var(--muted);font-size:15px;margin-bottom:28px}
+h2{font-size:26px;margin:40px 0 14px;padding-top:8px}
+h2:first-of-type{margin-top:8px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--cyan)}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px 22px}
+li{margin-bottom:10px}
+blockquote{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0;color:#d8d7d2;font-style:italic}
+hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+a{color:var(--cyan)}
+.cta{background:linear-gradient(135deg,rgba(128,100,219,.16),rgba(35,203,229,.12));border:1px solid rgba(128,100,219,.4);border-radius:16px;padding:26px;margin:40px 0}
+.cta p{margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--violet),var(--cyan));color:#06060a;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:6px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--violet)}
+.card h2{font-size:22px;margin:0 0 8px;padding:0}
+.card p.desc{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.card .meta{font-size:13.5px;color:var(--muted)}
+.cat{display:inline-block;font-size:12.5px;color:var(--cyan);border:1px solid rgba(35,203,229,.4);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{padding:26px 0 10px}
+.hero h1{margin-top:0}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:640px}
+.gateway{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+details.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--panel)}
+details.faq summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 20px 18px;color:#d8d7d2}
+</style>
+</head><body>
+<header class="site"><div class="wrap">
+<a href="/es/"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:38px;width:auto;display:block"></a>
+<nav class="lang-toggle"><a class="active">ES</a><a href="/en/cloudflare-search-for-agents-sitios-2026/">EN</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumb"><a href="/es/">Blog</a> &nbsp;/&nbsp; noticias</nav>
+<h1>Cloudflare le puso un buscador para agentes a tu sitio: qué es Search for Agents y por qué importa</h1>
+<p class="byline">Por <strong>inicIA</strong> · 1 de diciembre de 2026 · 6 min de lectura</p>
+<h2>Respuesta directa</h2>
+<p><strong>Cloudflare</strong> lanzó el <strong>25 de noviembre de 2026</strong> <strong>Search for Agents</strong>, en beta: con un interruptor en el panel de Cloudflare, un sitio web gana un endpoint de búsqueda en su propio dominio, en <strong>/.well-known/search</strong>, que los agentes de IA pueden consultar con palabras clave o en lenguaje natural. Cloudflare crea una instancia de su servicio AI Search, indexa el contenido del sitio y devuelve los pasajes relevantes en <strong>Markdown</strong>. La función está disponible en todos los planes, incluido el gratuito, con límites, y el uso se factura según los precios de AI Search desde el <strong>1 de diciembre de 2026</strong>.</p>
+<h2>Cómo funciona, paso a paso</h2>
+<ul>
+<li><strong>Un interruptor, una indexación:</strong> el dueño del sitio activa Search for Agents en Acciones rápidas de la página de resumen del dominio. Cloudflare crea la instancia de AI Search, empieza a indexar el contenido y expone el endpoint de búsqueda en el dominio.</li>
+<li><strong>El agente descubre el endpoint solo:</strong> Cloudflare agrega metadatos de descubrimiento a las páginas HTML del sitio, con etiquetas que indican dónde está el endpoint y cómo consultarlo. Con Markdown for Agents activado, la misma información viaja en las respuestas Markdown.</li>
+<li><strong>La respuesta trae pasajes, no respuestas escritas:</strong> el endpoint acepta peticiones GET y el método HTTP QUERY, definido en el estándar RFC 10008 de junio de 2026. Devuelve el contenido recuperado en Markdown; el modelo del agente escribe la respuesta con esos pasajes.</li>
+<li><strong>Las reglas del sitio siguen mandando:</strong> el uso del endpoint queda sujeto a la configuración del dominio: gestión de bots, control de rastreo de IA y reglas del firewall de aplicaciones web. Las páginas que el robots.txt bloquea quedan fuera de la indexación.</li>
+</ul>
+<h2>Qué cambia para tu negocio</h2>
+<ul>
+<li><strong>Tu sitio se vuelve consultable por agentes:</strong> hasta ahora, un agente que necesitaba un dato de tu sitio abría página tras página. Con un endpoint de búsqueda propio, el agente pregunta y recibe los pasajes que necesita, en tu dominio, con tu contenido.</li>
+<li><strong>La citabilidad se construye con estructura:</strong> un sitio con respuestas directas, preguntas frecuentes y páginas claras es el sitio que un endpoint de búsqueda devuelve. El trabajo de contenido que ya haces para las personas es el mismo que alimenta a los agentes.</li>
+<li><strong>El consejo de Cloudflare manda:</strong> la empresa recomienda indexar únicamente el contenido que se quiere hacer públicamente buscable. Antes de activar el interruptor, el negocio revisa qué páginas entran al índice y qué queda fuera.</li>
+<li><strong>El costo entra en diciembre:</strong> la facturación de AI Search empieza el 1 de diciembre de 2026, con una cantidad mensual incluida antes de los cargos. Un negocio que lo active revisa el consumo del primer mes antes de decidir si lo deja encendido.</li>
+</ul>
+<p>Nota: este artículo resume el anuncio de Cloudflare del 25 de noviembre de 2026 y la cobertura de la prensa especializada del 25 al 27 de noviembre. La función está en beta y la facturación de AI Search empieza el 1 de diciembre de 2026. Contenido informativo.</p>
+
+<div class="cta"><h2>¿Quieres IA que trabaje para tu negocio?</h2><p>Escríbenos por WhatsApp y hablemos de automatización y agentes de IA para tu negocio.</p><a class="btn" href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">WhatsApp inicIA</a></div>
+<h2>Enlaces relacionados</h2>
+<ul>
+<li><a href="https://ia.adriana.homes/es/tendencias-ia-negocios-2026-2027/">5 tendencias de IA para negocios en 2026 y 2027</a></li>
+<li><a href="https://ia.adriana.homes/es/ia-para-inmobiliarias/">IA para inmobiliarias: la guía completa 2026</a></li>
+<li><a href="https://ia.adriana.homes/es/google-gemini-agente-universal-trabajo-2026/">Google lanzó el agente universal de Gemini: el compañero digital con email propio</a></li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Qué es Search for Agents de Cloudflare?</summary><div class="a">
+<p>Una función lanzada el 25 de noviembre de 2026 que indexa un sitio web y le da un endpoint de búsqueda en /.well-known/search, que los agentes de IA pueden consultar para recibir pasajes del contenido en Markdown.</p>
+</div></details>
+<details class="faq"><summary>¿Cómo se activa Search for Agents?</summary><div class="a">
+<p>Con un interruptor en Acciones rápidas de la página de resumen del dominio en el panel de Cloudflare. Cloudflare crea la instancia de AI Search, indexa el contenido y expone el endpoint.</p>
+</div></details>
+<details class="faq"><summary>¿El endpoint escribe respuestas por el agente?</summary><div class="a">
+<p>Devuelve contenido recuperado en Markdown; el modelo del agente escribe la respuesta con esos pasajes. El endpoint acepta peticiones GET y el método HTTP QUERY.</p>
+</div></details>
+<details class="faq"><summary>¿Cuánto cuesta Search for Agents?</summary><div class="a">
+<p>Está disponible en todos los planes, incluido el gratuito, con límites. El uso se factura según los precios de AI Search, con la facturación desde el 1 de diciembre de 2026.</p>
+</div></details>
+</div></main>
+<footer class="site"><div class="wrap">
+<span style="display:flex;align-items:center;gap:10px"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:30px;width:auto;display:block"> <span>·&nbsp; © 2026 Todos los derechos reservados.</span></span>
+<span><a href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">Contacto por WhatsApp</a></span>
+</div></footer>
+</body></html>
