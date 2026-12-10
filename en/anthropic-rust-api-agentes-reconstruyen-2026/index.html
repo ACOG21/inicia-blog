@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson | inicIA</title>
+<meta name="description" content="Anthropic reported on November 25, 2026 how its Claude agents rebuilt the core of its Messages API, from Python to Rust: about 70% less CPU per request, over 80% less memory and a median time to first token about 20% faster, with the service running throughout.">
+<meta name="keywords" content="Anthropic Messages API Rust Claude agents 2026, Claude agents rebuild API Rust, legacy modernization AI agents">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ia.adriana.homes/en/anthropic-rust-api-agentes-reconstruyen-2026/">
+    <link rel="alternate" hreflang="es" href="https://ia.adriana.homes/es/anthropic-rust-api-agentes-reconstruyen-2026/" />
+    <link rel="alternate" hreflang="en" href="https://ia.adriana.homes/en/anthropic-rust-api-agentes-reconstruyen-2026/" />
+    <link rel="alternate" hreflang="x-default" href="https://ia.adriana.homes/es/anthropic-rust-api-agentes-reconstruyen-2026/" />
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson | inicIA">
+<meta property="og:description" content="Anthropic reported on November 25, 2026 how its Claude agents rebuilt the core of its Messages API, from Python to Rust: about 70% less CPU per request, over 80% less memory and a median time to first token about 20% faster, with the service running throughout.">
+<meta property="og:url" content="https://ia.adriana.homes/en/anthropic-rust-api-agentes-reconstruyen-2026/">
+<meta property="og:site_name" content="inicIA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson | inicIA">
+<meta name="twitter:description" content="Anthropic reported on November 25, 2026 how its Claude agents rebuilt the core of its Messages API, from Python to Rust: about 70% less CPU per request, over 80% less memory and a median time to first token about 20% faster, with the service running throughout.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson", "description": "Anthropic reported on November 25, 2026 how its Claude agents rebuilt the core of its Messages API, from Python to Rust: about 70% less CPU per request, over 80% less memory and a median time to first token about 20% faster, with the service running throughout.", "datePublished": "2026-12-01", "inLanguage": "en", "author": {"@type": "Organization", "name": "inicIA", "url": "https://ia.adriana.homes"}, "mainEntityOfPage": "https://ia.adriana.homes/en/anthropic-rust-api-agentes-reconstruyen-2026/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "inicIA", "item": "https://ia.adriana.homes/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ia.adriana.homes/en/"}, {"@type": "ListItem", "position": 3, "name": "Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson", "item": "https://ia.adriana.homes/en/anthropic-rust-api-agentes-reconstruyen-2026/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What did Anthropic rebuild with its agents?", "acceptedAnswer": {"@type": "Answer", "text": "The core request path of its Messages API, rewritten from Python to Rust with the help of Claude agents, per the engineering account published November 25, 2026."}}, {"@type": "Question", "name": "How much did the API improve after the migration?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic reports about 70% less CPU per request, over 80% less memory per request and a median time to first token about 20% faster. These are self-reported figures, without independent measurement."}}, {"@type": "Question", "name": "How did the agents work on the migration?", "acceptedAnswer": {"@type": "Answer", "text": "A coordinating agent handed each new type of difference between the old system and the new one to a worker agent, which resolved and verified it, with the human team supervising."}}, {"@type": "Question", "name": "What does this have to do with the MCP protocol?", "acceptedAnswer": {"@type": "Answer", "text": "In the same week, Anthropic reported over 700 million monthly downloads of the MCP SDK and over 10,000 connectors, with Tasks and Elicitation now generally available: agent infrastructure is growing alongside the models."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090E;--panel:#101218;--violet:#8064DB;--cyan:#23CBE5;--blue:#4F7BDD;--ivory:#F5F4F0;--text:#F5F4F0;--muted:#A9A7A1;--line:#20232e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header.site{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(8,9,14,.92);backdrop-filter:blur(8px);z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.wordmark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.wordmark .ia{color:var(--cyan)}
+.site-logo{display:block;width:auto}
+.lang-toggle{display:flex;gap:8px}
+.lang-toggle a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+.lang-toggle a.active{color:#fff;border-color:var(--cyan)}
+main{padding:44px 0 60px}
+h1{font-size:clamp(30px,5vw,44px);margin:18px 0 10px}
+.byline{color:var(--muted);font-size:15px;margin-bottom:28px}
+h2{font-size:26px;margin:40px 0 14px;padding-top:8px}
+h2:first-of-type{margin-top:8px}
+h3{font-size:20px;margin:28px 0 10px;color:var(--cyan)}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px 22px}
+li{margin-bottom:10px}
+blockquote{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0;color:#d8d7d2;font-style:italic}
+hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+a{color:var(--cyan)}
+.cta{background:linear-gradient(135deg,rgba(128,100,219,.16),rgba(35,203,229,.12));border:1px solid rgba(128,100,219,.4);border-radius:16px;padding:26px;margin:40px 0}
+.cta p{margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--violet),var(--cyan));color:#06060a;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:16px}
+.btn:hover{filter:brightness(1.1)}
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:6px}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:0 0 18px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--violet)}
+.card h2{font-size:22px;margin:0 0 8px;padding:0}
+.card p.desc{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.card .meta{font-size:13.5px;color:var(--muted)}
+.cat{display:inline-block;font-size:12.5px;color:var(--cyan);border:1px solid rgba(35,203,229,.4);border-radius:999px;padding:3px 12px;margin-bottom:12px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{padding:26px 0 10px}
+.hero h1{margin-top:0}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:640px}
+.gateway{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+details.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:var(--panel)}
+details.faq summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .a{padding:0 20px 18px;color:#d8d7d2}
+</style>
+</head><body>
+<header class="site"><div class="wrap">
+<a href="/en/"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:38px;width:auto;display:block"></a>
+<nav class="lang-toggle"><a class="active">EN</a><a href="/es/anthropic-rust-api-agentes-reconstruyen-2026/">ES</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumb"><a href="/en/">Blog</a> &nbsp;/&nbsp; noticias</nav>
+<h1>Anthropic rebuilt its own API with Claude agents: 70% less CPU and a modernization lesson</h1>
+<p class="byline">By <strong>inicIA</strong> · December 1, 2026 · 6 min read</p>
+<h2>Direct answer</h2>
+<p><strong>Anthropic</strong> published on <strong>November 25, 2026</strong> the technical account of how its own <strong>Claude</strong> agents rebuilt the core request path of its <strong>Messages API</strong>, moving it from <strong>Python to Rust</strong>. The result the company reports: about <strong>70% less CPU per request</strong>, over <strong>80% less memory</strong> per request and a median time to first token about <strong>20% faster</strong>, with the service running through the whole job. The lesson for a business goes beyond the language: the agents did the heavy work of a migration a human team would have taken months to complete, with a coordinating agent handing each type of difference between the old system and the new one to worker agents.</p>
+<h2>How the migration was done</h2>
+<ul>
+<li><strong>A coordinating agent and worker agents:</strong> per Anthropic's account, a coordinating agent handed each new type of difference between the old system and the new one to a worker agent, which resolved and verified it. Coordination and verification ran on the agents, with the human team supervising.</li>
+<li><strong>The measurable goal:</strong> the core request path is the route every call to the Claude API travels. Rewriting it in Rust aims at less CPU and less memory per request, and a faster first response for anyone using the API.</li>
+<li><strong>The figures Anthropic reports:</strong> about 70% less CPU per request, over 80% less memory per request and a median time to first token about 20% faster. These are self-reported figures from the company, on its own infrastructure, and still without independent measurement.</li>
+<li><strong>The protocol context:</strong> in the same week, Anthropic reported over 700 million monthly downloads of the MCP protocol SDK and over 10,000 connectors, with Tasks and Elicitation now generally available. The API migration and the protocol's growth are two sides of the same bet: agent infrastructure is becoming the product.</li>
+</ul>
+<h2>What changes for your business</h2>
+<ul>
+<li><strong>Legacy modernization has a new method:</strong> rewriting an old system was the project every team postponed for cost and risk. With agents that rewrite, compare and verify, the project becomes weeks of work with human supervision, and the business decides on the return, rather than on fear of change.</li>
+<li><strong>The saving is measured per request:</strong> 70% less CPU and 80% less memory per request translate into infrastructure cost for every call a customer makes. For a business serving thousands of requests a day, that is the cost line that falls.</li>
+<li><strong>Verification leads, speed follows:</strong> Anthropic's method dedicated whole agents to verifying that the new system behaved like the old one. A team copying the method copies the verification, and leaves speed as a consequence, rather than as the goal.</li>
+</ul>
+<p>Note: this article summarizes Anthropic's engineering account of November 25, 2026 and specialist press coverage of November 25 to 27. The performance figures are self-reported by Anthropic on its own infrastructure. Informational content.</p>
+
+<div class="cta"><h2>Want AI that works for your business?</h2><p>Message us on WhatsApp and let's talk about automation and AI agents for your business.</p><a class="btn" href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">WhatsApp inicIA</a></div>
+<h2>Related articles</h2>
+<ul>
+<li><a href="https://ia.adriana.homes/en/google-gemini-agente-universal-trabajo-2026/">Google launched the universal Gemini agent: the digital coworker with its own email</a></li>
+<li><a href="https://ia.adriana.homes/en/claude-haiku-5-5-90-porciento-mas-barato/">Claude Haiku 5.5 costs up to 90% less: the AI price war continues (and it benefits you)</a></li>
+<li><a href="https://ia.adriana.homes/en/que-es-un-agente-de-ia-negocios/">What an AI agent is and how a real business uses one</a></li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>What did Anthropic rebuild with its agents?</summary><div class="a">
+<p>The core request path of its Messages API, rewritten from Python to Rust with the help of Claude agents, per the engineering account published November 25, 2026.</p>
+</div></details>
+<details class="faq"><summary>How much did the API improve after the migration?</summary><div class="a">
+<p>Anthropic reports about 70% less CPU per request, over 80% less memory per request and a median time to first token about 20% faster. These are self-reported figures, without independent measurement.</p>
+</div></details>
+<details class="faq"><summary>How did the agents work on the migration?</summary><div class="a">
+<p>A coordinating agent handed each new type of difference between the old system and the new one to a worker agent, which resolved and verified it, with the human team supervising.</p>
+</div></details>
+<details class="faq"><summary>What does this have to do with the MCP protocol?</summary><div class="a">
+<p>In the same week, Anthropic reported over 700 million monthly downloads of the MCP SDK and over 10,000 connectors, with Tasks and Elicitation now generally available: agent infrastructure is growing alongside the models.</p>
+</div></details>
+</div></main>
+<footer class="site"><div class="wrap">
+<span style="display:flex;align-items:center;gap:10px"><img class="site-logo" src="/assets/logo-wordmark.png" alt="inicIA" style="height:30px;width:auto;display:block"> <span>·&nbsp; © 2026 Todos los derechos reservados.</span></span>
+<span><a href="https://wa.me/17866120930?text=Hola%20inicIA%2C%20vengo%20del%20blog%20y%20quiero%20hablar%20de%20IA%20para%20mi%20negocio.">Contacto por WhatsApp</a></span>
+</div></footer>
+</body></html>
